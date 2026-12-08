@@ -1,2 +1,2 @@
 import main
-main.Mimosa()
+main.main()
